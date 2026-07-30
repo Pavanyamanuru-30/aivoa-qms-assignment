@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+langgraph
+groq
+PyPDF2
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pytest
